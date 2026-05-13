@@ -1,0 +1,13 @@
+---
+title: "Home"
+---
+
+# Welcome to My Personal Homepage
+This is my big data course project website, built with Quarto and meets the requirements of literate programming.
+
+## About This Site
+- Project Requirement: Build a personal website with Quarto and publish to GitHub Pages
+- Course Content: Literate Programming, Reproducible Research
+- Development Tools: Positron + Quarto
+
+You can click "About Me" in the top navigation bar to view my detailed personal information.

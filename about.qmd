@@ -1,0 +1,39 @@
+---
+title: "About Me"
+---
+
+::: {layout="[45,55]"}
+::: {}
+<center>
+
+<!-- ![](images/avatar.png){width=80%} -->
+
+# About Me
+
+[📧 Email](mailto:3253825613@qq.com) | [💬 QQ](tencent://message/?uin=3253825613)
+</center>
+:::
+
+::: {}
+# Profile
+- **Name:** Wu Ping
+- **Student ID:** 2025303110005
+- **University:** Huazhong Agricultural University
+- **Major:** Soil Science (Master Year 1)
+
+---
+
+# 🎓 Education
+**Huazhong Agricultural University (HZAU) | Wuhan, China**
+College of Resources and Environment | Master Student | 2025.09 - Present
+
+---
+
+# 💻 Tools & Technologies
+This personal homepage is built with:
+- **Quarto:** Scientific publishing system
+- **Positron:** Next-generation data science IDE
+- **Tailored CSS:** Custom dark theme style
+- **Markdown:** Structured content writing
+:::
+:::
